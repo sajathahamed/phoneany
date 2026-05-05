@@ -1,0 +1,41 @@
+# OSX
+.DS_Store
+
+# Android/IntelliJ
+build/
+.idea
+.gradle
+local.properties
+*.iml
+*.hprof
+.cxx/
+
+# node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Bundle
+*.jsbundle
+
+# Ruby / CocoaPods
+/vendor/bundle/
+
+# Env
+.env
+.env.local
+
+# Build outputs
+android/app/build/
+android/.gradle/
+
+# Signing
+*.keystore
+!debug.keystore
+
+# Metro
+.metro-health-check*
+
+# Temporary
+*.log
+*.tmp
